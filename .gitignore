@@ -21,3 +21,4 @@ __pycache__/
 playwright-report/
 test-results/
 reports/
+target/
